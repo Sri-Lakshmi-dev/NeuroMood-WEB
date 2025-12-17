@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroMood</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+   <div id="welcome-page" class="page">
+    <h1 class="title">NeuroMood</h1>
+    <p class="tagline">Your expressions, softly decoded.</p>
+
+    <section class="info-card">
+      <h2>About</h2>
+      <p>NeuroMood detects your expressions in real time and reacts with a magical emoji and voice narration — all securely offline.</p>
+    </section>
+
+    <section class="info-card">
+      <h2>How it works</h2>
+      <ul>
+        <li>📷 Uses your webcam to scan facial expressions</li>
+        <li>🧠 AI detects your emotion</li>
+        <li>🧸 Reacts with animated emoji & soft voice</li>
+        <li>📊 Shows expression chart and mood history</li>
+        <li>🔐 Works entirely in your browser — private & offline</li>
+      </ul>
+    </section>
+
+
+    <button id="start-btn">Get Started</button>
+  </div>
+
+  <div id="detector-page" class="page hidden">
+    <video id="video" autoplay muted></video>
+    <div id="emoji-display">😐</div>
+    <p id="expression-text">Detecting...</p>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
